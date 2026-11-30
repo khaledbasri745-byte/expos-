@@ -215,7 +215,7 @@
                     المنصة مغلقة مؤقتاً بعد انتهاء فترة <span class="text-amber-300">السداسي الخامس (S5)</span>
                 </h1>
                 <p class="text-xs sm:text-sm text-blue-100/85 leading-relaxed font-medium max-w-xl mx-auto">
-                    انتهى العدّاد التنازلي المخصص لأرشيف السداسي الخامس يوم <strong class="text-white">31/12/2026 (23:59)</strong>، والمنصة حالياً في مرحلة الإغلاق المؤقت حتى موعد الصيانة والفتح يوم <strong class="text-amber-300">29/01/2027</strong> (وتستغرق الصيانة من <strong class="text-amber-300">24 ساعة إلى 48 ساعة</strong>).
+                    انتهى العدّاد التنازلي المخصص لأرشيف السداسي الخامس يوم <strong class="text-white">31/12/2026 (23:59)</strong>، والمنصة حالياً في مرحلة الإغلاق المؤقت حتى موعد الصيانة والفتح يوم <strong class="text-amber-300">29/01/2027</strong>.
                 </p>
             </div>
 
@@ -226,7 +226,7 @@
                         <i class="fa-solid fa-clock-rotate-left me-1"></i> العدّاد التنازلي حتى يوم 29/01/2027:
                     </span>
                     <div id="reopenCountdownStatus" class="text-xs sm:text-sm font-bold text-emerald-300">
-                        الموعد المجدول: 29 / 01 / 2027 (مدة الصيانة: 24 ساعة إلى 48 ساعة)
+                        الموعد المجدول: 29 / 01 / 2027 (23:59:59)
                     </div>
                 </div>
 
@@ -250,8 +250,23 @@
                 </div>
             </div>
 
-            <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3 text-xs">
-                <a href="mailto:khaled.basri745@gmail.com" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-black px-6 py-3.5 rounded-2xl transition-all shadow-lg">
+            <!-- وضع الطوارئ للأستاذ أثناء الإغلاق -->
+            <div class="rounded-2xl bg-amber-950/50 border border-amber-400/50 p-4 text-center space-y-2.5">
+                <div class="text-xs font-black text-amber-300 flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>وضع الطوارئ للأستاذ لتحميل ملفات البحوث</span>
+                </div>
+                <p class="text-[11px] text-amber-100/85 font-medium">
+                    للأساتذة فقط: يمكن الدخول لتحميل ملفات البحوث بإدخال <strong>الاسم أو اسم المقياس</strong> و<strong>رمز الاستجابة</strong>.
+                </p>
+                <button onclick="openProfessorEmergencyModal()" class="btn-shimmer inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-black px-6 py-3 rounded-xl text-xs transition-all shadow-lg cursor-pointer">
+                    <i class="fa-solid fa-key"></i>
+                    <span>دخول وضع الطوارئ للأستاذ</span>
+                </button>
+            </div>
+
+            <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3 text-xs flex-wrap">
+                <a href="mailto:khaled.basri745@gmail.com" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-500 text-white font-black px-6 py-3.5 rounded-2xl transition-all shadow-lg">
                     <i class="fa-solid fa-envelope"></i>
                     <span>التواصل مع الإدارة الأكاديمية</span>
                 </a>
@@ -281,7 +296,7 @@
                     المنصة تحت الصيانة في يوم 29/01/2027
                 </h1>
                 <p class="text-xs sm:text-sm text-slate-200 leading-relaxed font-semibold max-w-xl mx-auto">
-                    تُعلمكم إدارة المنصة أن <strong class="text-white">منصة البحوث الجامعية الرقمية</strong> تخضع لأعمال الصيانة والتحديث التقني والأكاديمي ابتداءً من يوم <strong class="text-amber-300">29/01/2027</strong> بعد فترة الإغلاق المؤقت التي بدأت عقب <strong class="text-white">31/12/2026</strong>، وتستغرق مدة الصيانة من <strong class="text-amber-300">24 ساعة إلى 48 ساعة</strong>.
+                    تُعلمكم إدارة المنصة أن <strong class="text-white">منصة البحوث الجامعية الرقمية</strong> تخضع لأعمال الصيانة والتحديث التقني والأكاديمي في يوم <strong class="text-amber-300">29/01/2027</strong> بعد فترة الإغلاق المؤقت التي بدأت عقب <strong class="text-white">31/12/2026</strong>.
                 </p>
             </div>
 
@@ -293,13 +308,22 @@
                     <span class="px-3 py-1 rounded-full bg-amber-500/20 text-amber-200 text-[11px] font-black">تحت الصيانة</span>
                 </div>
                 <div class="space-y-2 text-blue-100/90 font-medium">
-                    <p><i class="fa-solid fa-calendar-check text-amber-400 me-2"></i> <strong class="text-white">تاريخ بدء الصيانة:</strong> 29 / 01 / 2027</p>
-                    <p><i class="fa-solid fa-hourglass-half text-amber-300 me-2"></i> <strong class="text-white">مدة الصيانة المتوقعة:</strong> من 24 ساعة إلى 48 ساعة</p>
+                    <p><i class="fa-solid fa-calendar-check text-amber-400 me-2"></i> <strong class="text-white">تاريخ الصيانة المحدد:</strong> 29 / 01 / 2027</p>
                     <p><i class="fa-solid fa-shield-halved text-emerald-400 me-2"></i> <strong class="text-white">الهدف:</strong> تحديث الأرشيف الرقمي، مراجعة الملفات والروابط، وتهيئة المنصة للخدمة.</p>
                 </div>
             </div>
 
-            <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3 text-xs">
+            <div class="rounded-2xl bg-amber-950/50 border border-amber-400/50 p-4 text-center space-y-2">
+                <div class="text-xs font-black text-amber-300">
+                    <i class="fa-solid fa-shield-halved me-1"></i> وصول طوارئ للأستاذ لتحميل البحوث
+                </div>
+                <button onclick="openProfessorEmergencyModal()" class="btn-shimmer inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-black px-5 py-2.5 rounded-xl text-xs transition-all shadow-md cursor-pointer">
+                    <i class="fa-solid fa-key"></i>
+                    <span>دخول وضع الطوارئ للأستاذ</span>
+                </button>
+            </div>
+
+            <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3 text-xs flex-wrap">
                 <a href="mailto:khaled.basri745@gmail.com" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-black px-6 py-3.5 rounded-2xl transition-all shadow-lg">
                     <i class="fa-solid fa-envelope"></i>
                     <span>التواصل مع الدعم الفني</span>
@@ -386,7 +410,7 @@
                             إغلاق المنصة يوم <span class="text-amber-300">31/12/2026</span> على الساعة <span class="text-amber-300">23:59</span>
                         </h2>
                         <p id="countdownDescription" class="text-xs sm:text-[13px] text-blue-100/85 leading-relaxed font-medium">
-                            نحن حالياً في <strong class="text-white font-extrabold">السداسي الخامس (S5)</strong>. عند انتهاء العدّاد التنازلي تظهر واجهة الإغلاق المؤقت ثم واجهة الصيانة في يوم <strong class="text-amber-300 font-extrabold">29/01/2027</strong> ولمدة تتراوح بين <strong class="text-amber-300 font-extrabold">24 ساعة إلى 48 ساعة</strong>.
+                            نحن حالياً في <strong class="text-white font-extrabold">السداسي الخامس (S5)</strong>. عند انتهاء العدّاد التنازلي تظهر واجهة الإغلاق المؤقت ثم واجهة الصيانة في يوم <strong class="text-amber-300 font-extrabold">29/01/2027</strong>.
                         </p>
                     </div>
 
@@ -423,7 +447,7 @@
                     </div>
                     <div class="flex items-center gap-2.5 bg-blue-950/60 px-3.5 py-2.5 rounded-xl border border-amber-500/40">
                         <i class="fa-solid fa-screwdriver-wrench text-amber-300 text-sm shrink-0"></i>
-                        <span><strong class="text-amber-300">يوم الصيانة:</strong> 29/01/2027 (24 إلى 48 ساعة)</span>
+                        <span><strong class="text-amber-300">يوم الصيانة:</strong>     29/01/2027 (24 الى 48 ساعة)</span>
                     </div>
                 </div>
             </div>
@@ -454,7 +478,7 @@
                         <span class="text-[10px] font-black bg-blue-950 text-amber-300 px-2.5 py-0.5 rounded-full">السداسي 5 (S5)</span>
                     </div>
                     <p class="text-xs text-slate-700 font-semibold leading-relaxed">
-                        البحوث والمقاييس المدرجة أدناه خاصة بـ <strong>السداسي الخامس (S5)</strong> ومتاحة للتحميل حتى <strong>31/12/2026 (23:59)</strong>، وبعدها تظهر واجهة الإغلاق المؤقت ثم واجهة الصيانة المخصصة ليوم <strong>29/01/2027</strong> ولمدة تتراوح بين <strong>24 ساعة إلى 48 ساعة</strong>.
+                        البحوث والمقاييس المدرجة أدناه خاصة بـ <strong>السداسي الخامس (S5)</strong> ومتاحة للتحميل حتى <strong>31/12/2026 (23:59)</strong>، وبعدها تظهر واجهة الإغلاق المؤقت ثم واجهة الصيانة المخصصة ليوم <strong>29/01/2027</strong>.
                     </p>
                 </div>
             </div>
@@ -1058,6 +1082,82 @@
     </button>
 
     <!-- ==========================================================================
+       MODAL: PROFESSOR EMERGENCY MODE (NAME OR MODULE + RESPONSE CODE)
+       ========================================================================== -->
+    <div id="professorEmergencyModal" onclick="if(event.target === this) closeProfessorEmergencyModal()" class="modal-backdrop fixed inset-0 z-50 hidden flex items-center justify-center p-3 bg-slate-950/85 backdrop-blur-md">
+        <div class="modal-box bg-white w-full max-w-lg rounded-2xl shadow-2xl flex flex-col overflow-hidden border border-amber-400/60">
+            <div class="p-4 bg-slate-900 text-white flex justify-between items-center shrink-0 border-b border-amber-500/30">
+                <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-xl bg-amber-500/20 text-amber-300 flex items-center justify-center text-base shadow-inner shrink-0 border border-amber-400/40">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-black text-sm sm:text-base text-amber-300">وضع الطوارئ للأستاذ — تحميل البحوث</h3>
+                        <p class="text-[11px] text-slate-300">اكتب اسمك أو اسم المقياس ورمز الاستجابة</p>
+                    </div>
+                </div>
+                <button onclick="closeProfessorEmergencyModal()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-rose-600 hover:rotate-90 text-white flex items-center justify-center transition-all duration-300 cursor-pointer shadow-2xs shrink-0 text-xs">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="p-5 text-xs sm:text-sm text-slate-700 space-y-4 max-h-[75vh] overflow-y-auto">
+                <!-- Auth Form -->
+                <form id="emergencyAuthForm" onsubmit="verifyProfessorEmergency(event)" class="space-y-3.5">
+                    <div>
+                        <label for="profNameInput" class="block text-xs font-black text-slate-800 mb-1.5">
+                            <i class="fa-solid fa-user-tie text-blue-600 me-1"></i> اكتب اسمك أو اسم المقياس:
+                        </label>
+                        <input type="text" id="profNameInput" required placeholder="اكتب اسمك أو اسم المقياس"
+                            class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 text-xs sm:text-sm font-bold focus:outline-none focus:bg-white focus:border-blue-600 focus:ring-4 focus:ring-blue-600/10 transition-all">
+                    </div>
+
+                    <div>
+                        <label for="profResponseCodeInput" class="block text-xs font-black text-slate-800 mb-1.5">
+                            <i class="fa-solid fa-key text-amber-600 me-1"></i> رمز الاستجابة:
+                        </label>
+                        <input type="password" id="profResponseCodeInput" required placeholder="أدخل رمز الاستجابة"
+                            class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 text-xs sm:text-sm font-bold focus:outline-none focus:bg-white focus:border-amber-500 focus:ring-4 focus:ring-amber-500/10 transition-all" dir="ltr">
+                    </div>
+
+                    <!-- Rejection Result Box -->
+                    <div id="emergencyRejectionBox" class="hidden p-3.5 rounded-xl bg-rose-50 border border-rose-300 text-rose-800 text-xs font-black flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-xmark text-rose-600 text-base mt-0.5 shrink-0"></i>
+                        <span id="emergencyRejectionText">تم رفض الوصول: البيانات أو رمز الاستجابة غير صحيح.</span>
+                    </div>
+
+                    <button type="submit" class="btn-shimmer w-full flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 active:scale-98 text-slate-950 font-black py-3 px-4 rounded-xl text-xs sm:text-sm shadow-md transition-all cursor-pointer">
+                        <i class="fa-solid fa-unlock-keyhole"></i>
+                        <span>التحقق وفتح ملفات البحوث</span>
+                    </button>
+                </form>
+
+                <!-- Unlocked Research Files Panel -->
+                <div id="emergencyFilesPanel" class="hidden space-y-3.5 pt-2 border-t border-slate-200">
+                    <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-950 flex items-center justify-between gap-2">
+                        <div class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-emerald-600 text-lg shrink-0"></i>
+                            <div>
+                                <div id="verifiedProfTitle" class="font-black text-xs sm:text-sm">تم التحقق بنجاح</div>
+                                <div id="verifiedProfModule" class="text-[11px] text-emerald-800 font-semibold">ملفات البحوث متاحة للتحميل</div>
+                            </div>
+                        </div>
+                        <button onclick="resetProfessorEmergency()" class="text-[11px] font-bold bg-white hover:bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg border border-slate-300 cursor-pointer shrink-0">
+                            خروج
+                        </button>
+                    </div>
+
+                    <div id="emergencyDownloadList" class="space-y-2.5"></div>
+                </div>
+            </div>
+
+            <div class="p-3 bg-slate-50 border-t border-slate-200 text-center shrink-0">
+                <button onclick="closeProfessorEmergencyModal()" class="px-5 py-2 bg-slate-700 hover:bg-slate-800 active:scale-95 text-white font-bold rounded-xl transition-all cursor-pointer text-xs shadow-sm">إغلاق</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
        MODAL: COMPANY LAW PDF VERSIONS MODAL
        ========================================================================== -->
     <div id="companyLawPdfModal" onclick="if(event.target === this) closeCompanyLawPdfModal()" class="modal-backdrop fixed inset-0 z-50 hidden flex items-center justify-center p-3 bg-slate-900/80 backdrop-blur-md">
@@ -1288,9 +1388,142 @@
 
         // موعد إغلاق المنصة: 31/12/2026 الساعة 23:59:59
         const CLOSE_DEADLINE = new Date('2026-12-31T23:59:59').getTime();
-        // بداية فترة الصيانة 29/01/2027 ونهايتها بعد 48 ساعة (31/01/2027 00:00:00)
+        // بداية ونهاية يوم الصيانة 29/01/2027
         const MAINTENANCE_29_START = new Date('2027-01-29T00:00:00').getTime();
-        const MAINTENANCE_29_END = new Date('2027-01-31T00:00:00').getTime();
+        const MAINTENANCE_29_END = new Date('2027-01-29T23:59:59').getTime();
+
+        // بيانات وضع الطوارئ وملفات البحوث
+        const PROFESSORS_EMERGENCY_AUTH = [
+            {
+                displayName: 'الدكتور بوستة محمد',
+                aliases: ['بوستة محمد', 'د بوستة محمد', 'د. بوستة محمد', 'بوستة', 'قانون الشركات', 'مقياس قانون الشركات'],
+                moduleTitle: 'قانون الشركات — المؤسسة ذات المسؤولية المحدودة ذات الشخص الوحيد',
+                codes: ['BOUSTA-2026', 'PROF-S5-2026'],
+                files: [
+                    { label: 'النسخة الشاملة الكاملة (PDF)', url: 'https://bosfiles.net/download/dzWnzv4-H5IKr4XgtiAIiQ', filename: 'النسخة_الشاملة_قانون_الشركات.pdf', icon: 'fa-file-pdf', color: 'bg-rose-600 hover:bg-rose-700' },
+                    { label: 'النسخة المختصرة المعروضة (PDF)', url: 'https://bosfiles.net/download/T5AqNrUTkR_hQ-TFzn3wPw', filename: 'النسخة_المختصرة_قانون_الشركات.pdf', icon: 'fa-file-pdf', color: 'bg-orange-600 hover:bg-orange-700' },
+                    { label: 'ملف البحث (Word DOCX)', url: 'https://bosfiles.net/download/4gU3D-MrECNWVqbc0lLzqw', filename: 'المؤسسة_ذات_المسؤولية_المحدودة_ذات_الشخص_الوحيد.docx', icon: 'fa-file-word', color: 'bg-blue-600 hover:bg-blue-700' }
+                ]
+            },
+            {
+                displayName: 'الأستاذ صادق فاروق',
+                aliases: ['صادق فاروق', 'أ صادق فاروق', 'أ. صادق فاروق', 'صادق', 'نظرية المحاسبة', 'مقياس نظرية المحاسبة'],
+                moduleTitle: 'نظرية المحاسبة — موقع النظام المحاسبي المالي من نظرية المحاسبة',
+                codes: ['SADOK-2026', 'PROF-S5-2026'],
+                files: [
+                    { label: 'ملف البحث (PDF مباشر)', url: 'https://bosfiles.net/download/Hwi371iqAr3T9-7NR_O5lQ', filename: 'موقع_النظام_المحاسبي_المالي_من_نظرية_المحاسبة.pdf', icon: 'fa-file-pdf', color: 'bg-emerald-600 hover:bg-emerald-700' },
+                    { label: 'ملف البحث (Word DOCX)', url: 'https://bosfiles.net/download/doDvhM9NbLrukbY5Y5_eaw', filename: 'موقع_النظام_المحاسبي_المالي_من_نظرية_المحاسبة.docx', icon: 'fa-file-word', color: 'bg-blue-600 hover:bg-blue-700' }
+                ]
+            },
+            {
+                displayName: 'الأستاذة كرفيس فاطمة',
+                aliases: ['كرفيس فاطمة', 'أ كرفيس فاطمة', 'أ. كرفيس فاطمة', 'كرفيس', 'محاسبة الشركات', 'مقياس محاسبة الشركات'],
+                moduleTitle: 'محاسبة الشركات — المعالجة المحاسبية للخسائر وأثرها على الوضعية المالية للمؤسسة',
+                codes: ['KERFIS-2026', 'PROF-S5-2026'],
+                files: [
+                    { label: 'ملف البحث (PDF مباشر)', url: 'https://bosfiles.net/download/Wm9-ddb-jGNLMdGRZoxoqg', filename: 'المعالجة_المحاسبية_للخسائر_وأثرها_على_الوضعية_المالية.pdf', icon: 'fa-file-pdf', color: 'bg-emerald-600 hover:bg-emerald-700' }
+                ]
+            },
+            {
+                displayName: 'الأستاذ قاسمي عبد الكريم',
+                aliases: ['قاسمي عبد الكريم', 'أ قاسمي عبد الكريم', 'أ. قاسمي عبد الكريم', 'قاسمي', 'التسيير المالي', 'مقياس التسيير المالي'],
+                moduleTitle: 'التسيير المالي — تحليل المخاطر التشغيلية بإستخدام الرافعة ونقطة تعادل',
+                codes: ['KASMI-2026', 'PROF-S5-2026'],
+                files: [
+                    { label: 'ملف البحث (PDF مباشر)', url: 'https://bosfiles.net/download/gbM0jjo2_teWs_hkXsVQDA', filename: 'تحليل_المخاطر_التشغيلية_بإستخدام_الرافعة_ونقطة_تعادل.pdf', icon: 'fa-file-pdf', color: 'bg-emerald-600 hover:bg-emerald-700' },
+                    { label: 'ملف البحث (Word DOCX)', url: 'https://bosfiles.net/download/Z-_quPC8M7RjvJmal7fc6g', filename: 'تحليل_المخاطر_التشغيلية_بإستخدام_الرافعة_ونقطة_تعادل.docx', icon: 'fa-file-word', color: 'bg-blue-600 hover:bg-blue-700' }
+                ]
+            }
+        ];
+
+        function normalizeArabicName(str) {
+            return String(str || '')
+                .toLowerCase()
+                .replace(/[أإآ]/g, 'ا')
+                .replace(/ة/g, 'ه')
+                .replace(/ى/g, 'ي')
+                .replace(/[^\u0600-\u06FFa-z0-9\s]/g, ' ')
+                .replace(/\s+/g, ' ')
+                .trim();
+        }
+
+        function openProfessorEmergencyModal() {
+            const modal = document.getElementById('professorEmergencyModal');
+            resetProfessorEmergency();
+            modal.classList.remove('hidden');
+            requestAnimationFrame(() => {
+                modal.classList.add('show');
+            });
+        }
+
+        function closeProfessorEmergencyModal() {
+            const modal = document.getElementById('professorEmergencyModal');
+            modal.classList.remove('show');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 250);
+        }
+
+        function resetProfessorEmergency() {
+            const form = document.getElementById('emergencyAuthForm');
+            const filesPanel = document.getElementById('emergencyFilesPanel');
+            const rejectionBox = document.getElementById('emergencyRejectionBox');
+            const nameInput = document.getElementById('profNameInput');
+            const codeInput = document.getElementById('profResponseCodeInput');
+
+            if (form) form.classList.remove('hidden');
+            if (filesPanel) filesPanel.classList.add('hidden');
+            if (rejectionBox) rejectionBox.classList.add('hidden');
+            if (nameInput) nameInput.value = '';
+            if (codeInput) codeInput.value = '';
+        }
+
+        function verifyProfessorEmergency(event) {
+            event.preventDefault();
+            const rawName = document.getElementById('profNameInput').value;
+            const rawCode = (document.getElementById('profResponseCodeInput').value || '').trim().toUpperCase();
+            const normName = normalizeArabicName(rawName);
+
+            const rejectionBox = document.getElementById('emergencyRejectionBox');
+            const rejectionText = document.getElementById('emergencyRejectionText');
+            const form = document.getElementById('emergencyAuthForm');
+            const filesPanel = document.getElementById('emergencyFilesPanel');
+            const verifiedProfTitle = document.getElementById('verifiedProfTitle');
+            const verifiedProfModule = document.getElementById('verifiedProfModule');
+            const downloadList = document.getElementById('emergencyDownloadList');
+
+            const matchedProf = PROFESSORS_EMERGENCY_AUTH.find(prof => {
+                const nameMatch = prof.aliases.some(alias => normalizeArabicName(alias) === normName);
+                const codeMatch = prof.codes.includes(rawCode);
+                return nameMatch && codeMatch;
+            });
+
+            if (!matchedProf) {
+                rejectionText.textContent = 'تم رفض الدخول: الاسم أو اسم المقياس أو رمز الاستجابة غير صحيح. يرجى التحقق والمحاولة مجدداً.';
+                rejectionBox.classList.remove('hidden');
+                showToast('تم رفض الدخول — رمز الاستجابة أو البيانات غير صحيحة', 'info');
+                return;
+            }
+
+            rejectionBox.classList.add('hidden');
+            form.classList.add('hidden');
+            filesPanel.classList.remove('hidden');
+
+            verifiedProfTitle.textContent = `مرحباً ${matchedProf.displayName}`;
+            verifiedProfModule.textContent = matchedProf.moduleTitle;
+
+            downloadList.innerHTML = matchedProf.files.map(file => `
+                <a href="${file.url}" download="${file.filename}" target="_blank" onclick="showToast('جاري تحميل ${file.label}...', 'success')" class="btn-shimmer flex items-center justify-between p-3.5 rounded-xl ${file.color} text-white font-black text-xs shadow-md transition-all">
+                    <span class="flex items-center gap-2.5">
+                        <i class="fa-solid ${file.icon} text-sm"></i>
+                        <span>${file.label}</span>
+                    </span>
+                    <i class="fa-solid fa-download text-sm"></i>
+                </a>
+            `).join('');
+
+            showToast(`تم تفعيل وضع الطوارئ لـ ${matchedProf.displayName}`, 'success');
+        }
 
         function setVisibleScreen(screenKey) {
             const closedScreen = document.getElementById('platformClosedScreen');
@@ -1328,7 +1561,7 @@
             if (openSecondsEl) openSecondsEl.textContent = String(seconds).padStart(2, '0');
 
             if (reopenStatusEl) {
-                reopenStatusEl.textContent = 'موعد الصيانة المجدول: 29 / 01 / 2027 (مدة الصيانة: 24 ساعة إلى 48 ساعة)';
+                reopenStatusEl.textContent = 'موعد الصيانة المجدول: 29 / 01 / 2027';
             }
         }
 
@@ -1360,8 +1593,8 @@
                 if (secondsEl) secondsEl.textContent = '00';
             }
 
-            const isMaintenanceWindow = now >= MAINTENANCE_29_START && now < MAINTENANCE_29_END;
-            if (isMaintenanceWindow) {
+            const isMaintenance29Day = now >= MAINTENANCE_29_START && now <= MAINTENANCE_29_END;
+            if (isMaintenance29Day) {
                 setVisibleScreen('maintenance29');
             } else if (diffToClose <= 0) {
                 setVisibleScreen('closed');
@@ -1690,6 +1923,10 @@
             if (e.key === 'Escape') {
                 const teamModal = document.getElementById('teamModal');
                 const pdfModal = document.getElementById('companyLawPdfModal');
+                const emergencyModal = document.getElementById('professorEmergencyModal');
+                if (emergencyModal && !emergencyModal.classList.contains('hidden')) {
+                    closeProfessorEmergencyModal();
+                }
                 if (teamModal && !teamModal.classList.contains('hidden')) {
                     closeTeamModal();
                 }
